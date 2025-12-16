@@ -1,0 +1,17 @@
+{
+  "name": "mern-crud-app",
+  "version": "1.0.0",
+  "description": "A simple MERN stack application for CRUD operations using a JSON file as a database.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "fs": "0.0.1-security"
+  },
+  "author": "",
+  "license": "ISC"
+}
